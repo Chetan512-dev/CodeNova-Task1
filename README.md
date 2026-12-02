@@ -67,3 +67,9 @@ CodeNova Task 1
 ## Project Screenshot
 
 ![GitHub Repository](screenshots/github_repository.png)
+
+## Test Results
+
+All 6 unit tests passed successfully.
+
+![Unit Test Results](screenshots/test_results.png)
