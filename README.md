@@ -63,3 +63,7 @@ python -m unittest -v test_crypto.py
 ## Author
 
 CodeNova Task 1
+
+## Project Screenshot
+
+![GitHub Repository](screenshots/github_repository.png)
